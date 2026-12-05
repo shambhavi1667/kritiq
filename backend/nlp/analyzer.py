@@ -48,7 +48,7 @@ Return ONLY the JSON. No explanation. No markdown.
 """
 
     response = client.chat.completions.create(
-        model="qwen/qwen3.8-27b",
+        model="openai/gpt-oss-20b",
         messages=[{"role": "user", "content": prompt}],
         temperature=0.1
     )
